@@ -1,0 +1,16 @@
+TY - JOUR
+T1 - Gauging Geographic Literacy to Inform Puget Sound Restoration
+JF - Ecological Restoration
+JO - 
+SP - 164
+LP - 168
+DO - 10.3368/er.41.4.164
+VL - 41
+IS - 4
+AU - Trimbach, David J.
+AU - Niggemann, Rebecca
+A2 - ,
+Y1 - 2023/12/01
+UR - http://er.uwpress.org/content/41/4/164.abstract
+N2 - 
+ER -
